@@ -6,7 +6,7 @@ A command-line tool to harmonise the colour, tone and saturation of haematoxylin
 
 Colour transfer is performed using the Reinhard et al. (2001) algorithm in the CIE Lab colour space. For each image, the mean and standard deviation of each Lab channel (L, a, b) are matched to a common target computed as the batch average. A tissue mask (based on luminance) excludes background pixels — white areas such as vessels, sinusoids or empty space — from the statistics, so they do not bias the colour reference. No spatial resampling is applied; output images are pixel-for-pixel identical in resolution to their inputs.
 
-- Reinhard E. et al. (2001). Color transfer between images. IEEE Computer Graphics and Applications, 21(5), 34–41. https://doi.org/10.1109/38.946629
+> Reinhard E. et al. (2001). Color transfer between images. IEEE Computer Graphics and Applications, 21(5), 34–41. https://doi.org/10.1109/38.946629
 
 
 
